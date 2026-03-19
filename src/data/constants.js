@@ -100,6 +100,7 @@ export const JOB_STATUS_META = {
 
 // ─── Navigation ───────────────────────────────────────────────
 export const NAV_ITEMS = [
+  { id: 'today',     label: 'Today',     },
   { id: 'overview',  label: 'Overview',  },
   { id: 'planner',   label: 'Planner',   },
   { id: 'tasks',     label: 'Tasks',     },
